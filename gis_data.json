@@ -1,0 +1,25 @@
+{
+  "status": "success",
+  "data": [
+    {
+      "id": "TOW-001",
+      "driver_name": "Budi Santoso",
+      "car_model": "Isuzu Giga",
+      "plate_number": "B 1234 RO",
+      "last_lat": -6.2088,
+      "last_lng": 106.8456,
+      "status": "Dalam Perjalanan",
+      "eta": "15 Menit"
+    },
+    {
+      "id": "TOW-002",
+      "driver_name": "Agus Setiawan",
+      "car_model": "Hino Dutro",
+      "plate_number": "B 5678 CT",
+      "last_lat": -6.2147,
+      "last_lng": 106.8900,
+      "status": "Stanby",
+      "eta": "-"
+    }
+  ]
+}

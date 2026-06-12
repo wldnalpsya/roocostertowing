@@ -1,0 +1,11 @@
+{
+  "status": "success",
+  "message": "Login berhasil",
+  "data": {
+    "id": 1,
+    "username": "admin",
+    "name": "Administrator Rocoster",
+    "role": "admin",
+    "token": "dummy_token_rocostertowing_2024"
+  }
+}
